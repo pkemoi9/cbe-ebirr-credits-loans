@@ -1,0 +1,17 @@
+{
+  "name": "cbe-loans-credit-portal",
+  "version": "1.0.0",
+  "description": "Multi-stage digital loan origination system for Ethiopia (ETB) with trilingual localization, PostgreSQL persistence, and Telegram Bot review hub.",
+  "main": "server.js",
+  "scripts": {
+    "build": "echo \"No build step required\"",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
